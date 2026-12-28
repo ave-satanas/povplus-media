@@ -12,3 +12,4 @@ Published pictures are never changed in place, because live pages link to them. 
 - The banner's landscape and the tree in the Pantheon emblem were made with ChatGPT.
 - The small icons on the buttons and headings are from [Heroicons](https://heroicons.com) (MIT License).
 - The lettering is set in Crimson Pro (SIL Open Font License).
+- The pages for the SeneaL UI add-ons (`v1/bridge`, `v1/styler`, `v1/livemarks`, `v1/shared/seneal`) are lettered in Forum by Denis Masharov (SIL Open Font License), and their banner's landscape was made with ChatGPT. SeneaL UI is by SeneaL; the add-ons are unofficial.
